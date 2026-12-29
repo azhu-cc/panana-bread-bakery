@@ -11,13 +11,5 @@ My cookbook, on your computer. Pick a recipe, drag the slider, and every amount 
 - **[Download for Windows](../../releases/latest/download/Panana-Bread-Bakery-Windows.exe)** (Windows 10 or newer)
 - **[Download for Mac](../../releases/latest/download/Panana-Bread-Bakery-Mac.dmg)** (macOS 13 or newer)
 
-I add new recipes over time. Download it again to get them.
+I add new recipes over time. Download it again to get them!
 
-### The first time you open it
-
-Your computer may warn you. That's normal for small apps like this one, which don't have a paid certificate.
-
-- **Windows:** click **More info**, then **Run anyway**.
-- **Mac:** try to open it once. Then go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway**.
-
-Made by Panana.
