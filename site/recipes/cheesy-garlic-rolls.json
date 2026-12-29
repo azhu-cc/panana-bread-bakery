@@ -1,0 +1,527 @@
+{
+  "title": "Cheesy Garlic Rolls",
+  "world": "paper-garden",
+  "tags": ["Bread", "Savory"],
+  "note": "Four cheeses, garlic butter with thyme and rosemary, and a herb glaze while they're hot.",
+  "kicker": "Pull-apart · four cheeses · {?garlic<75|a whole bulb}{?garlic>=75|{=round(garlic/50)} whole bulbs} of garlic",
+  "source": {
+    "name": "Sage Bakes' cheesy garlic rolls",
+    "url": "https://sagebakes.com/cheesy-garlic-rolls/",
+    "after": "with more herbs and more cheese"
+  },
+  "yield": {
+    "n": 12,
+    "one": "roll",
+    "many": "rolls"
+  },
+  "start": 16,
+  "span": {
+    "min": 6,
+    "max": 36,
+    "step": 1
+  },
+  "presets": [
+    8,
+    12,
+    16,
+    18,
+    24,
+    30
+  ],
+  "shape": "roll",
+  "sets": [
+    {
+      "holds": 6,
+      "pans": [
+        "8×8"
+      ],
+      "label": "one 8×8"
+    },
+    {
+      "holds": 8,
+      "pans": [
+        "9×9"
+      ],
+      "label": "one 9×9"
+    },
+    {
+      "holds": 12,
+      "pans": [
+        "9×13"
+      ],
+      "label": "one 9×13"
+    },
+    {
+      "holds": 16,
+      "pans": [
+        "12×8",
+        "8×8"
+      ],
+      "label": "a 12×8 and an 8×8"
+    },
+    {
+      "holds": 18,
+      "pans": [
+        "9×9",
+        "9×9"
+      ],
+      "label": "two 9×9"
+    },
+    {
+      "holds": 20,
+      "pans": [
+        "9×13",
+        "9×9"
+      ],
+      "label": "a 9×13 and a 9×9"
+    },
+    {
+      "holds": 24,
+      "pans": [
+        "9×13",
+        "9×13"
+      ],
+      "label": "two 9×13"
+    },
+    {
+      "holds": 30,
+      "pans": [
+        "9×13",
+        "9×13",
+        "8×8"
+      ],
+      "label": "two 9×13 and an 8×8"
+    },
+    {
+      "holds": 36,
+      "pans": [
+        "9×13",
+        "9×13",
+        "9×13"
+      ],
+      "label": "three 9×13"
+    }
+  ],
+  "groups": [
+    {
+      "id": "dough",
+      "name": "Dough",
+      "icon": "bread",
+      "items": [
+        {
+          "id": "milk",
+          "name": "Room temperature milk",
+          "qty": 230,
+          "unit": "g",
+          "alt": {
+            "qty": 1,
+            "unit": "cup"
+          },
+          "fill": "egg",
+          "buy": "milk"
+        },
+        {
+          "id": "egg",
+          "name": "Eggs, room temperature",
+          "qty": 2,
+          "unit": "egg",
+          "gPer": 50,
+          "whole": true,
+          "say": "",
+          "buy": "eggs"
+        },
+        {
+          "id": "dbutter",
+          "name": "Unsalted butter, soft",
+          "qty": 75,
+          "unit": "g",
+          "alt": {
+            "qty": 5.25,
+            "unit": "tbsp"
+          },
+          "buy": "unsalted butter"
+        },
+        {
+          "id": "sugar",
+          "name": "Granulated sugar",
+          "qty": 50,
+          "unit": "g",
+          "alt": {
+            "qty": 0.25,
+            "unit": "cup"
+          }
+        },
+        {
+          "id": "flour",
+          "name": "Bread flour",
+          "qty": 540,
+          "unit": "g",
+          "alt": {
+            "qty": 4.25,
+            "unit": "cup"
+          }
+        },
+        {
+          "id": "dsalt",
+          "name": "Salt",
+          "qty": 10,
+          "unit": "g",
+          "alt": {
+            "qty": 1.75,
+            "unit": "tsp"
+          },
+          "buy": "salt"
+        },
+        {
+          "id": "yeast",
+          "name": "Fast action yeast",
+          "qty": 7,
+          "unit": "g",
+          "alt": {
+            "qty": 2.25,
+            "unit": "tsp"
+          }
+        },
+        {
+          "id": "dherb",
+          "name": "Dried Italian herb blend",
+          "qty": 6,
+          "unit": "g",
+          "alt": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "note": "the first of the herb additions",
+          "say": "dried Italian herb blend"
+        }
+      ]
+    },
+    {
+      "id": "spread",
+      "name": "Garlic herb butter",
+      "icon": "garlic",
+      "hint": "herbs optional — see notes",
+      "items": [
+        {
+          "id": "fbutter",
+          "name": "Very soft unsalted butter",
+          "qty": 140,
+          "unit": "g",
+          "alt": {
+            "qty": 10,
+            "unit": "tbsp"
+          },
+          "buy": "unsalted butter"
+        },
+        {
+          "id": "fcream",
+          "name": "Cream cheese, softened",
+          "qty": 140,
+          "unit": "g",
+          "alt": {
+            "qty": 10,
+            "unit": "tbsp"
+          },
+          "opt": true,
+          "note": "equal weight to the butter"
+        },
+        {
+          "id": "garlic",
+          "name": "Garlic, finely grated",
+          "qty": 50,
+          "unit": "g",
+          "alt": {
+            "qty": 3.75,
+            "unit": "tbsp"
+          },
+          "note": "about {=round(garlic/5)|clove|cloves}"
+        },
+        {
+          "id": "fsalt",
+          "name": "Salt",
+          "qty": 5,
+          "unit": "g",
+          "alt": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "buy": "salt"
+        },
+        {
+          "id": "fpars",
+          "name": "Fresh parsley, chopped",
+          "qty": 12,
+          "unit": "g",
+          "alt": {
+            "qty": 3,
+            "unit": "tbsp"
+          }
+        },
+        {
+          "id": "fthym",
+          "name": "Fresh thyme, chopped",
+          "qty": 12,
+          "unit": "g",
+          "alt": {
+            "qty": 3,
+            "unit": "tbsp"
+          },
+          "note": "replaces the chives"
+        },
+        {
+          "id": "frose",
+          "name": "Fresh rosemary, chopped fine",
+          "qty": 4,
+          "unit": "g",
+          "alt": {
+            "qty": 1,
+            "unit": "tbsp"
+          },
+          "note": "half quantity — it dominates"
+        },
+        {
+          "id": "foreg",
+          "name": "Dried oregano",
+          "qty": 3,
+          "unit": "g",
+          "alt": {
+            "qty": 1.5,
+            "unit": "tsp"
+          }
+        },
+        {
+          "id": "fchil",
+          "name": "Chili flakes",
+          "qty": 1.5,
+          "unit": "g",
+          "alt": {
+            "qty": 0.5,
+            "unit": "tsp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cheese",
+      "name": "Cheese, layered in this order",
+      "icon": "swirl",
+      "hint": "swap freely — see notes",
+      "items": [
+        {
+          "id": "mozz",
+          "name": "Low-moisture mozzarella, shredded",
+          "qty": 275,
+          "unit": "g",
+          "alt": {
+            "qty": 2.25,
+            "unit": "cup"
+          },
+          "note": "melt"
+        },
+        {
+          "id": "chedd",
+          "name": "Cheddar, shredded",
+          "qty": 130,
+          "unit": "g",
+          "alt": {
+            "qty": 1.125,
+            "unit": "cup"
+          },
+          "note": "flavour"
+        },
+        {
+          "id": "provo",
+          "name": "Provolone, shredded",
+          "qty": 80,
+          "unit": "g",
+          "alt": {
+            "qty": 0.6667,
+            "unit": "cup"
+          },
+          "note": "stretch"
+        },
+        {
+          "id": "fparm",
+          "name": "Parmesan, grated",
+          "qty": 45,
+          "unit": "g",
+          "alt": {
+            "qty": 0.5,
+            "unit": "cup"
+          },
+          "note": "salt",
+          "buy": "parmesan"
+        }
+      ]
+    },
+    {
+      "id": "wash",
+      "name": "Egg wash",
+      "icon": "clove",
+      "whole": true,
+      "items": [
+        {
+          "id": "wegg",
+          "name": "Egg",
+          "qty": 1,
+          "unit": "egg",
+          "gPer": 50,
+          "every": 16,
+          "say": "",
+          "buy": "eggs"
+        },
+        {
+          "id": "wmilk",
+          "name": "Milk or heavy cream",
+          "qty": 5,
+          "unit": "g",
+          "alt": {
+            "qty": 1,
+            "unit": "tsp"
+          },
+          "buy": "milk"
+        }
+      ]
+    },
+    {
+      "id": "glaze",
+      "name": "Butter herb glaze",
+      "icon": "sprig",
+      "items": [
+        {
+          "id": "gbutter",
+          "name": "Salted butter",
+          "qty": 45,
+          "unit": "g",
+          "alt": {
+            "qty": 3,
+            "unit": "tbsp"
+          }
+        },
+        {
+          "id": "grose",
+          "name": "Rosemary sprigs, whole",
+          "qty": 1,
+          "unit": "sprig",
+          "whole": true,
+          "every": 16,
+          "note": "steeped, then removed",
+          "say": "of rosemary",
+          "buy": "whole rosemary"
+        },
+        {
+          "id": "gpars",
+          "name": "Fresh parsley, chopped",
+          "qty": 4,
+          "unit": "g",
+          "alt": {
+            "qty": 1,
+            "unit": "tbsp"
+          }
+        },
+        {
+          "id": "gthym",
+          "name": "Fresh thyme, chopped",
+          "qty": 4,
+          "unit": "g",
+          "alt": {
+            "qty": 1,
+            "unit": "tbsp"
+          }
+        },
+        {
+          "id": "gparm",
+          "name": "Parmesan, for dusting",
+          "qty": 10,
+          "unit": "g",
+          "alt": {
+            "qty": 1.5,
+            "unit": "tbsp"
+          },
+          "buy": "parmesan"
+        },
+        {
+          "id": "gsalt",
+          "name": "Flaky sea salt",
+          "qty": 1,
+          "unit": "pinch",
+          "whole": true,
+          "every": 12,
+          "say": "of flaky sea salt"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the dough",
+      "time": "9–10 min knead",
+      "text": "Whisk {yeast} and {sugar} into {milk} until dissolved. Add {egg}, {dbutter}, {flour}, {dsalt}, and {dherb} straight away and mix until a soft dough forms, then knead until smooth and elastic. Keep it soft and slightly tacky rather than dry — extra flour is what makes these dense. A stretched piece should thin out without tearing."
+    },
+    {
+      "title": "First rise",
+      "time": "1–1.5 hr",
+      "text": "Oiled bowl, covered, somewhere warm, until doubled. Check at the hour mark; a cool kitchen takes the full 90 minutes."
+    },
+    {
+      "title": "Make the garlic herb butter",
+      "time": "5 min",
+      "text": "Mix {fbutter} with {garlic}, {fsalt}, {fpars}, {fthym}, {frose}, {foreg}, and {fchil} into a spreadable paste. Raw, it should taste sharp and aggressive — the oven mellows it. The butter has to be genuinely soft or it tears the dough. Optional: beat in {fcream} for a tangier, richer filling that stays creamy instead of soaking into the crumb. It roughly doubles the spread, so take it thinner across the dough rather than piling it on."
+    },
+    {
+      "title": "Prep the cheeses",
+      "time": "5 min",
+      "text": "Keep {mozz}, {chedd}, {provo}, and {fparm} in separate piles. They go on in order, not pre-mixed: mozzarella for melt, cheddar and provolone for flavour and stretch, parmesan last for salt."
+    },
+    {
+      "title": "Roll out",
+      "time": "10 min{?pans>1| a log}",
+      "text": "{?pans==1|Keep the {=g_dough|g} of dough in one piece. Roll it into a rectangle about 40 cm deep and {=n*4.5|cm} long, which gives you {=n|rolls} at 4.5 cm a slice. Spread the {=g_spread|g} of garlic butter,}{?pans>1|Divide the {=g_dough|g} of dough into {=pans|logs} — one per pan — and work one at a time with the rest covered. Roll each into a rectangle about 40 cm deep and long enough for its rolls at 4.5 cm a slice. Spread the garlic butter,} leaving a clean 2 cm border along the far edge so the seam seals.{?pans>1|{@\n{?m>1|Each}{?m==1|The} {tin}, {=p_n|rolls}: {=p*g_dough|g} dough, {=p_n*4.5|cm} long, {=p*g_spread|g} garlic butter}}"
+    },
+    {
+      "title": "Fill and roll",
+      "time": "10 min{?pans>1| a log}",
+      "text": "Scatter the cheeses in order and press lightly so they stick. Roll slowly and tightly from the long edge with even pressure, then pinch the seam closed.{?pans>1|{@\n{?m>1|Each}{?m==1|The} {tin}, {=p_n|rolls}: {=p*mozz|g} mozzarella, {=p*chedd|g} cheddar, {=p*provo|g} provolone, {=p*fparm|g} parmesan}}"
+    },
+    {
+      "title": "Cut",
+      "time": "5 min{?pans>1| a log}",
+      "text": "Slide unflavoured dental floss under the log, cross it over the top and pull — cleaner than a knife, and it won't squash the swirl. Slices land around 4.5 cm, {=n} in all."
+    },
+    {
+      "title": "Second rise",
+      "time": "30–45 min",
+      "text": "Greased {?pans==1|pan}{?pans>1|pans}, cut side up, a little space between each: {@{=p_n|rolls} in {?m>1|each}{?m==1|the} {tin}}. Cover and rise until visibly puffy. Cutting this short is what makes rolls tight instead of soft."
+    },
+    {
+      "title": "Preheat",
+      "time": "start mid-rise",
+      "text": "190°C / 375°F.{?pans>1| You're running {=pans|pans}, so use two racks and plan to swap them.}"
+    },
+    {
+      "title": "Egg wash and bake",
+      "time": "18–22 min",
+      "text": "Whisk {wegg} with {wmilk} and brush lightly. Bake until light golden — deep brown means dry. The original calls for 15–20 minutes; the extra cheese pushes it slightly longer, so start checking at 18."
+    },
+    {
+      "title": "Infuse the glaze",
+      "time": "10 min steep",
+      "text": "Melt {gbutter} over low heat, drop in {grose}, and steep off the heat — no hard simmer or the rosemary turns bitter. Fish out the {?grose==1|sprig}{?grose>1|sprigs}, then stir in {gpars} and {gthym}."
+    },
+    {
+      "title": "Glaze immediately",
+      "time": "10 min rest",
+      "text": "Brush generously the moment each pan comes out, while the rolls are hot enough to absorb it. Dust with {gparm} and {gsalt}. Wait 10 minutes before pulling apart so the cheese sets."
+    }
+  ],
+  "tips": [
+    "**Cream cheese is worth trying.** Beaten into the garlic butter at equal weight, it holds the filling together as a creamy layer instead of letting the butter melt straight into the crumb, and the tang cuts the richness of four cheeses. The trade is volume — the spread roughly doubles, so go thinner across the dough or the rolls get heavy and the seam struggles to close. Take it out of the fridge when you take out the butter; cold cream cheese beats into lumps.",
+    "**The cheeses are a suggestion.** Swap any of them for what you have or prefer — the ratio matters more than the specific four. Keep low-moisture mozzarella as the bulk of it for melt and stretch, then use the rest for flavour: gruyère, fontina, gouda, monterey jack, pepper jack, or more cheddar all work. Skip fresh mozzarella and anything very soft, which release water and make the centres soggy.",
+    "**The herbs are flexible too.** Cilantro or thinly sliced green onion both work in place of the parsley and thyme, and either one suits the garlic well. Use what you have, use one instead of three, or leave the fresh herbs out entirely — the dried Italian blend in the dough and the oregano in the butter carry enough on their own. Garlic and cheese are doing most of the work here.",
+    "**Room temperature milk slows the rise.** Expect the first rise to run toward the long end of the range. To speed it up without warming the milk, proof the dough in the oven with only the light on.",
+    "**Eggs don't divide.** The dough wants 2 eggs per [540 g] flour, which almost never lands on a whole number. The tool rounds to the nearest egg and then nudges the milk up or down by the difference, so hydration stays where the original recipe has it. For {=n|rolls} that's {egg} and {milk}.",
+    "**Trust the grams.** Cup volumes are rounded to fractions you can actually measure, so they drift a little from the weights — most at flour, which scoops anywhere from [120 to 145 g] per cup.",
+    "**Ceiling on cheese.** Sage Bakes warns that overfilling makes cheese leak during the bake. The 30% boost here is near the limit — roll tight and keep the seam border clean rather than adding more.",
+    "**If you have the time, infuse the butter a night ahead.** Melt the butter gently with the garlic and herbs, take it off the heat, and let it sit while the flavour pulls into the fat — melted butter extracts far more than soft butter ever will. Then refrigerate overnight so it sets firm again. Pull it out an hour before you need it and beat it back to a spreadable paste. The garlic reads deeper and rounder than the raw version, and the herbs stop tasting like separate green flecks. Keep it in the fridge the whole time rather than on the counter, and use it within a few days."
+  ]
+}

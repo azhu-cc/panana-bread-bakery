@@ -1,0 +1,10 @@
+{
+  "name": "bakery",
+  "compatibility_date": "2026-12-01",
+  // Once you have a domain on Cloudflare: write it in both spots below, then delete the // in front of "routes" and "base_path".
+  // "routes": [{ "pattern": "YOURDOMAIN/bakery*", "zone_name": "YOURDOMAIN" }],
+  "assets": {
+    // "base_path": "/bakery",
+    "directory": "./site"
+  }
+}

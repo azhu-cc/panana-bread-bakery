@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Panana Bread Bakery</title>
+<meta name="description" content="Recipes from Panana's kitchen. Drag the slider and every amount follows, in the ingredients and the steps.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Panana Bread Bakery">
+<meta property="og:description" content="Recipes that rescale as you drag, from Panana's kitchen.">
+<meta property="og:image" content="/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Delius&family=Vollkorn:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="home">
+<header class="cover">
+  <canvas class="prop" id="pCheese" aria-hidden="true"></canvas><canvas class="prop" id="pSprig" aria-hidden="true"></canvas>
+  <canvas class="prop" id="pGarlic" aria-hidden="true"></canvas><canvas class="prop" id="pRoll" aria-hidden="true"></canvas>
+  <div class="sampler">
+    <h1 id="siteTitle" aria-label="Panana Bread Bakery">Panana Bread Bakery</h1>
+    <div class="motifs" id="motifs" aria-hidden="true"></div>
+    <a class="btn" data-write>Send me a recipe</a>
+  </div>
+</header>
+<main id="shelf" class="in">
+  <div class="top"><h2 id="shelfHead">Recipes</h2><button class="btn pale" id="showAll" type="button" hidden>Show all recipes</button><input id="find" type="search" placeholder="Find a recipe or ingredient" aria-label="Find a recipe or ingredient" hidden></div>
+  <ul id="grid"></ul>
+</main>
+<footer><div class="band"></div><p class="in">Got one I should bake? Email it to <a data-write data-show></a></p>
+<nav class="in kin" id="more-me" aria-label="More from Panana" hidden><p class="hand">Made by Panana, who does other things too.</p><a class="btn pale" data-site="portfolio">See my portfolio</a><a class="btn pale" data-site="photobooth">Try my photobooth</a></nav></footer>
+</div>
+
+<div id="recipe" hidden>
+<header class="head in">
+  <div class="row"><a class="back" href="#">Back to all recipes</a><div class="acts"><button class="btn pale" id="shop" type="button">Shopping list</button></div></div>
+  <div class="hero"><div><h1 id="rTitle"></h1><p id="rNote"></p><p class="hand" id="rSource" style="margin-top:8px"></p></div><canvas id="stage" role="img"></canvas></div>
+</header>
+<div class="sew"><div class="in">
+  <div class="count"><button type="button" id="less" aria-label="Make fewer">−</button><output id="made" for="amount" aria-live="polite"></output><button type="button" id="more" aria-label="Make more">+</button></div>
+  <div class="rail"><i id="rail"></i><input id="amount" type="range" aria-label="How many to make"></div>
+  <div class="units" role="radiogroup" aria-label="Measurements"><label><input type="radio" name="u" id="uBoth" value="both"><span>Both</span></label><label><input type="radio" name="u" id="uG" value="g"><span>Grams</span></label><label><input type="radio" name="u" id="uCup" value="cup"><span>Cups</span></label></div>
+</div></div>
+<main class="in"><div class="book"><section class="leaf"><h2>Ingredients</h2><div id="ings"></div></section><section class="leaf"><h2>Method</h2><ol id="steps"></ol><div id="tipBox" hidden><h2 style="margin-top:34px">Notes</h2><div id="tips"></div></div></section></div></main>
+<dialog id="list" aria-label="Shopping list"><h2 id="listHead"></h2><ul id="listRows"></ul><div class="acts"><button class="btn" id="copy" type="button">Copy</button><button class="btn pale" id="shut" type="button">Close</button></div></dialog>
+</div>
+
+<div id="world" hidden></div>
+
+<script src="js/recipe.js"></script><script src="js/stitch.js"></script><script src="js/pencil.js"></script><script src="js/app.js"></script>
+</body>
+</html>

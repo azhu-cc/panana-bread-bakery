@@ -1,0 +1,12 @@
+{
+  "name": "Panana Bread Bakery",
+  "file": "Panana-Bread-Bakery",
+  "id": "cc.azhu.bakery",
+  "category": "public.app-category.food-and-drink",
+  "build": "node build.js",
+  "web": "site",
+  "camera": false,
+  "width": 1180,
+  "height": 860,
+  "background": "#fff4e4"
+}
